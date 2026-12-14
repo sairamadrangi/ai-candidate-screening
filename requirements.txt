@@ -1,0 +1,5 @@
+python-dotenv
+typing_extensions
+langchain
+langchain-groq
+langgraph
